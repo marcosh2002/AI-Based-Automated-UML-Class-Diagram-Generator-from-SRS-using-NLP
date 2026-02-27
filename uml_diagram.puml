@@ -1,0 +1,11 @@
+@startuml
+class Course {
+  Module
+}
+class Student {
+  StudentID
+  Name
+}
+class Teacher
+Teacher -- Course : teach
+@enduml
